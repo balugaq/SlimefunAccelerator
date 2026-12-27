@@ -16,7 +16,7 @@ byte-buddy = "1.15.1"
 guizhan-lib-plugin = "1.7.6"         # 原 pom: 1.7.6 (provided)，Maven Central 可解析，保留
 # Plugins
 shadow = "9.6.1"
-run-paper = "3.1.0"
+run-paper = "3.2.0"
 
 [libraries]
 spigot-api = { module = "org.spigotmc:spigot-api", version.ref = "spigot-api" }
