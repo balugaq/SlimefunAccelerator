@@ -13,7 +13,7 @@ lombok = "1.18.48"                   # 原 pom: 1.18.34 (provided)
 jetbrains-annotations = "26.1.0"     # 原 pom: 24.1.0 (compile)
 byte-buddy = "1.15.1"
 # Auto Updater
-guizhan-lib-plugin = "1.7.6"         # 原 pom: 1.7.6 (provided)，Maven Central 可解析，保留
+guizhan-lib-plugin = "3.1.0"         # 原 pom: 1.7.6 (provided)，Maven Central 可解析，保留
 # Plugins
 shadow = "9.6.1"
 run-paper = "3.2.0"
